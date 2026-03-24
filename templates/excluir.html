@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Controle de Resmas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+
+    <h2>Excluir Registro</h2>
+
+    <p class="aviso-excluir">
+        Tem certeza que deseja excluir este registro?
+    </p>
+
+    <ul class="lista-excluir">
+        <li><b>ID:</b> {{ registro.id }}</li>
+        <li><b>Colaborador:</b> {{ registro.colaborador }}</li>
+        <li><b>Departamento:</b> {{ registro.departamento }}</li>
+        <li><b>Impressora:</b> {{ registro.impressora }}</li>
+        <li><b>Quantidade:</b> {{ registro.quantidade }}</li>
+        <li><b>Data:</b> {{ registro.data }}</li>
+    </ul>
+
+    <form method="POST">
+        <button class="btn excluir-confirmar" type="submit">
+            ✔ SIM, excluir
+        </button>
+    </form>
+
+    <a class="btn voltar" href="/historico">⬅ Cancelar</a>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Controle de Resmas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+
+    <h2>Editar Registro</h2>
+
+    <form method="POST" class="formulario">
+
+        <label>Colaborador:</label>
+        <input name="colaborador" value="{{ registro.colaborador }}" required>
+
+        <label>Departamento:</label>
+        <input name="departamento" value="{{ registro.departamento }}" required>
+
+        <label>Impressora:</label>
+        <input name="impressora" value="{{ registro.impressora }}" required>
+
+        <label>Quantidade:</label>
+        <input name="quantidade" type="number" value="{{ registro.quantidade }}" required>
+
+        <label>Data:</label>
+        <input name="data" type="date" value="{{ registro.data }}" required>
+
+        <button class="btn salvar" type="submit">
+            Salvar Alterações
+        </button>
+    </form>
+
+    <a class="btn voltar" href="/historico">⬅ Voltar</a>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Controle de Resmas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+
+    <h2>Estoque Atual</h2>
+
+    <p class="estoque-info">
+        <b>Total de resmas em estoque:</b> {{ total }}
+    </p>
+
+    <a class="btn voltar" href="/">⬅ Voltar</a>
+</div>
+</body>
+</html>

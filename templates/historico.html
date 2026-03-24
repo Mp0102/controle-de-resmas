@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Controle de Resmas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+
+    <h2>Histórico de Movimentações</h2>
+
+    <table class="tabela">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Colaborador</th>
+                <th>Departamento</th>
+                <th>Impressora</th>
+                <th>Quantidade</th>
+                <th>Data</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        {% for item in dados %}
+            <tr>
+                <td>{{ item.id }}</td>
+                <td>{{ item.colaborador }}</td>
+                <td>{{ item.departamento }}</td>
+                <td>{{ item.impressora }}</td>
+                <td>{{ item.quantidade }}</td>
+                <td>{{ item.data }}</td>
+                <td>
+                    <a class="btn editar" href="/editar/{{ item.id }}">Editar</a>
+                    <a class="btn excluir" href="/excluir/{{ item.id }}">Excluir</a>
+                </td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+
+    <a class="btn voltar" href="/">⬅ Voltar</a>
+</div>
+</body>
+</html>

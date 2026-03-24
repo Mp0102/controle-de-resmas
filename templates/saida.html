@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrar Saída</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>📤 Registrar Saída</h2>
+
+    <form method="POST" class="form-box">
+
+        <label>Colaborador:</label>
+        <input name="colaborador" required>
+
+        <label>Departamento:</label>
+        <input name="departamento" required>
+
+        <label>Impressora:</label>
+        <input name="impressora" required>
+
+        <label>Quantidade usada:</label>
+        <input name="quantidade" type="number" min="1" required>
+
+        <label>Data:</label>
+        <input name="data" type="date" required>
+
+        <button type="submit" class="btn-submit">Registrar Saída</button>
+    </form>
+
+    <br>
+    <a class="btn-voltar" href="/">⬅ Voltar</a>
+</div>
+
+</body>
+</html>

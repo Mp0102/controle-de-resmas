@@ -1,0 +1,403 @@
+/* ======== ESTILO GERAL ======== */
+body {
+    background: #f2f4f7;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 40px;
+    color: #333;
+}
+
+/* ======== CONTAINER ======== */
+.container {
+    background: white;
+    width: 450px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+/* ======== TÍTULO ======== */
+h1 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* ======== MENU ======== */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* ======== BOTÕES ======== */
+.btn {
+    background: #007bff;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+/* ======== FORMULÁRIO ======== */
+.form-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+    color: #444;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* ======== BOTÃO SUBMIT ======== */
+.btn-submit {
+    margin-top: 15px;
+    background: #28a745;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-submit:hover {
+    background: #1e7e34;
+}
+
+/* ======== BOTÃO VOLTAR ======== */
+.btn-voltar {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 16px;
+}
+
+.btn-voltar:hover {
+    text-decoration: underline;
+}
+
+/* ======== ESTILO GERAL ======== */
+body {
+    background: #f2f4f7;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 40px;
+    color: #333;
+}
+
+/* ======== CONTAINER PRINCIPAL ======== */
+.container {
+    background: #ffffff;
+    width: 450px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.10);
+}
+
+/* ======== TÍTULOS ======== */
+h1, h2 {
+    margin-bottom: 25px;
+}
+
+/* ======== MENU (Página Inicial) ======== */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* ======== BOTÕES DO MENU ======== */
+.btn {
+    background: #007bff;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+/* ======== FORMULÁRIO ======== */
+.form-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+    color: #444;
+}
+
+/* CAMPO DE INPUT */
+input {
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* ======== BOTÃO SUBMIT ======== */
+.btn-submit {
+    margin-top: 15px;
+    background: #28a745;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-submit:hover {
+    background: #1e7e34;
+}
+
+/* ======== BOTÃO VOLTAR ======== */
+.btn-voltar {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 16px;
+}
+
+.btn-voltar:hover {
+    text-decoration: underline;
+}
+
+/* ======== TABELAS (para histórico futuramente) ======== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    background: #f9f9f9;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:hover td {
+    background: #eef5ff;
+}
+
+/* CONTAINER PADRÃO */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 12px rgba(0,0,0,0.1);
+}
+
+/* TÍTULO */
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* TABELA */
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.tabela thead {
+    background: #007bff;
+    color: white;
+}
+
+.tabela th,
+.tabela td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabela tr:hover {
+    background: #eef7ff;
+}
+
+/* BOTÕES DE AÇÕES */
+.btn {
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    color: white;
+}
+
+.btn.editar {
+    background: #ffc107;
+    color: #000;
+}
+
+.btn.excluir {
+    background: #dc3545;
+}
+
+.btn.voltar {
+    background: #6c757d;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* HOVERS */
+.btn.editar:hover {
+    background: #e0a800;
+}
+
+.btn.excluir:hover {
+    background: #c82333;
+}
+
+.btn.voltar:hover {
+    background: #5a6268;
+}
+
+/* Texto do estoque */
+.estoque-info {
+    font-size: 18px;
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 8px;
+    border-left: 4px solid #007bff;
+    margin-bottom: 20px;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 12px rgba(0,0,0,0.1);
+}
+
+/* Formulário */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario label {
+    font-weight: bold;
+    color: #333;
+}
+
+.formulario input {
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* Botão salvar */
+.btn.salvar {
+    background: #28a745;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn.salvar:hover {
+    background: #218838;
+}
+
+/* Botão voltar */
+.btn.voltar {
+    background: #6c757d;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.btn.voltar:hover {
+    background: #5a6268;
+}
+
+/* Aviso */
+.aviso-excluir {
+    font-size: 18px;
+    padding: 12px;
+    background: #fff3cd;
+    border-left: 4px solid #ffca2c;
+    border-radius: 6px;
+    color: #856404;
+}
+
+/* Lista de dados */
+.lista-excluir {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    list-style: none;
+    line-height: 28px;
+    font-size: 16px;
+}
+
+.lista-excluir li b {
+    color: #333;
+}
+
+/* Botão de exclusão */
+.btn.excluir-confirmar {
+    background: #dc3545;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 17px;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.btn.excluir-confirmar:hover {
+    background: #c82333;
+}
