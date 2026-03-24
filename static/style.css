@@ -401,3 +401,16 @@ table tr:hover td {
 .btn.excluir-confirmar:hover {
     background: #c82333;
 }
+
+/* Mensagem de erro */
+.erro-login {
+    background: #f8d7da;
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Campos do login já usam .formulario e .btn.salvar */

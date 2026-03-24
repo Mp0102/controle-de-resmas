@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Controle de Resmas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+
+    <h2>Login</h2>
+
+    {% if erro %}
+    <p class="erro-login">{{ erro }}</p>
+    {% endif %}
+
+    <form method="POST" class="formulario">
+
+        <label>Usuário:</label>
+        <input type="text" name="usuario" required>
+
+        <label>Senha:</label>
+        <input type="password" name="senha" required>
+
+        <button class="btn salvar" type="submit">Entrar</button>
+    </form>
+
+</div>
+
+</body>
+</html>
