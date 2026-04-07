@@ -13,7 +13,7 @@ ADMIN_USER = os.getenv("ADMIN_USER")
 ADMIN_PASS = os.getenv("ADMIN_PASS")
 
 def db():
-    conn = sqlite3.connect("banco.db")
+    conn = sqlite3.connect("./database/banco.db")
     conn.row_factory = sqlite3.Row
     return conn
 
@@ -178,6 +178,8 @@ def excluir(excluir_id):
     return render_template("excluir.html", registro=registro)
 
 
-if __name__ == "__main__":
-    app.run(debug=True)
+#if __name__ == "__main__":
+    #app.run(host="0.0.0.0", port=5000)
+
+    
 
