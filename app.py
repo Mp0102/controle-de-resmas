@@ -1,3 +1,6 @@
+import datetime
+from datetime import datetime
+
 from flask import Flask, render_template, request, redirect, session
 import sqlite3
 import os
@@ -110,13 +113,81 @@ def saida():
 # --------------------------
 # HISTÓRICO
 # --------------------------
-@app.route("/historico")
+#@app.route("/historico")
+#@login_required
+#def historico():
+    #conn = db()
+    #dados = conn.execute("SELECT * FROM estoque").fetchall()
+    #conn.close()
+   #return render_template("historico.html", dados=dados)
+#from datetime import datetime
+
+@app.route("/historico", methods=["GET", "POST"])
 @login_required
 def historico():
     conn = db()
-    dados = conn.execute("SELECT * FROM estoque").fetchall()
-    conn.close()
-    return render_template("historico.html", dados=dados)
+    cursor = conn.cursor()
+
+    # Capturar filtros (podem vir preenchidos ou vazios)
+    data_inicio = request.form.get("data_inicio")
+    data_fim = request.form.get("data_fim")
+    colaborador = request.form.get("colaborador")
+    departamento = request.form.get("departamento")
+    impressora = request.form.get("impressora")
+
+    # Base da query
+    query = "SELECT * FROM estoque WHERE 1=1"
+    params = []
+
+    # Filtros opcionais
+    if data_inicio and data_fim:
+        query += " AND date(data) BETWEEN ? AND ?"
+        params += [data_inicio, data_fim]
+
+    if colaborador and colaborador != "":
+        query += " AND colaborador = ?"
+        params.append(colaborador)
+
+    if departamento and departamento != "":
+        query += " AND departamento = ?"
+        params.append(departamento)
+
+    if impressora and impressora != "":
+        query += " AND impressora = ?"
+        params.append(impressora)
+
+    # Buscar dados filtrados
+    cursor.execute(query, params)
+    dados = cursor.fetchall()
+
+    # Calcular total filtrado
+    total_query = query.replace("SELECT *", "SELECT SUM(quantidade)")
+    cursor.execute(total_query, params)
+    total_periodo = cursor.fetchone()[0] or 0
+
+    # Carregar listas para preencher SELECTs
+    cursor.execute("SELECT DISTINCT colaborador FROM estoque")
+    colaboradores = [c[0] for c in cursor.fetchall()]
+
+    cursor.execute("SELECT DISTINCT departamento FROM estoque")
+    departamentos = [d[0] for d in cursor.fetchall()]
+
+    cursor.execute("SELECT DISTINCT impressora FROM estoque")
+    impressoras = [i[0] for i in cursor.fetchall()]
+
+    return render_template(
+        "historico.html",
+        dados=dados,
+        total_periodo=total_periodo,
+        data_inicio=data_inicio,
+        data_fim=data_fim,
+        colaboradores=colaboradores,
+        departamentos=departamentos,
+        impressoras=impressoras,
+        colaborador=colaborador,
+        departamento=departamento,
+        impressora=impressora
+    )
 
 # --------------------------
 # ESTOQUE ATUAL
@@ -178,8 +249,8 @@ def excluir(excluir_id):
     return render_template("excluir.html", registro=registro)
 
 
-#if __name__ == "__main__":
-    #app.run(host="0.0.0.0", port=5000)
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000)
 
     
 

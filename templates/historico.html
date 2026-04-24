@@ -9,7 +9,50 @@
 <div class="container">
 
     <h2>Histórico de Movimentações</h2>
+<form method="POST" class="filtro-periodo">
 
+    <label>Data inicial:</label>
+    <input type="date" name="data_inicio" value="{{ data_inicio }}">
+
+    <label>Data final:</label>
+    <input type="date" name="data_fim" value="{{ data_fim }}">
+
+    <br><br>
+
+    <label>Colaborador:</label>
+    <select name="colaborador">
+        <option value="">Todos</option>
+        {% for c in colaboradores %}
+            <option value="{{ c }}" {% if c == colaborador %}selected{% endif %}>{{ c }}</option>
+        {% endfor %}
+    </select>
+
+    <label>Departamento:</label>
+    <select name="departamento">
+        <option value="">Todos</option>
+        {% for d in departamentos %}
+            <option value="{{ d }}" {% if d == departamento %}selected{% endif %}>{{ d }}</option>
+        {% endfor %}
+    </select>
+
+    <label>Impressora:</label>
+    <select name="impressora">
+        <option value="">Todas</option>
+        {% for i in impressoras %}
+            <option value="{{ i }}" {% if i == impressora %}selected{% endif %}>{{ i }}</option>
+        {% endfor %}
+    </select>
+
+    <br><br>
+
+    <button class="btn" type="submit">Filtrar</button>
+</form>
+{% if total_periodo is not none %}
+<h3>
+    🔍 Total de resmas filtradas:
+    <strong>{{ total_periodo }}</strong>
+</h3>
+{% endif %}
     <table class="tabela">
         <thead>
             <tr>
@@ -44,4 +87,4 @@
     <a class="btn voltar" href="/">⬅ Voltar</a>
 </div>
 </body>
-</html>
+</html> 

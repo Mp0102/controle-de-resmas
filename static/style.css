@@ -414,3 +414,18 @@ table tr:hover td {
 }
 
 /* Campos do login já usam .formulario e .btn.salvar */
+.filtro-periodo {
+    margin-bottom: 20px;
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.filtro-periodo label {
+    margin-right: 10px;
+}
+
+.filtro-periodo input {
+    margin-right: 20px;
+    padding: 4px;
+}
